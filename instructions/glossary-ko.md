@@ -1075,3 +1075,10 @@ _Last updated: 2026-11-28_
 | draft evaders (Israel) | 병역 기피자 |
 | market stabilisation fund (Korea) | 증시안정펀드 |
 | "victory at hand" (Trump) | "승리가 눈앞에" |
+| Herzliya (Israel) | 헤르츨리야 |
+| Balhaf (Yemen) | 발하프 |
+| Hawiyah gas plant (Saudi Arabia) | 하위야 가스 플랜트 |
+| Shahram Irani (Iranian navy commander) | 샤흐람 이라니 (이란 해군 사령관) |
+| Qassem al-Aboudi (Iraqi national security adviser) | 카심 알아부디 (이라크 국가안보보좌관) |
+| "tool of Trump" (Mokhber) | "트럼프의 도구" |
+| Bir Abu Shamlah (Sanaa) | 비르 아부 샴라 |
