@@ -6,7 +6,7 @@ Pinned Korean renderings for recurring terms, so the Korean edition uses identic
 
 Register: analytical written style, 한다체 (plain reportive). Numbers in Arabic numerals with Korean units where natural (약 8,470만 배럴, 10억 달러). Outlet names stay in their original form ([Al Jazeera](...), [Bloomberg](...)); links unchanged. Confidence ratings: **신뢰도: 높음 / 중간 / 낮음**.
 
-_Last updated: 2026-11-28_
+_Last updated: 2026-11-30_
 
 ---
 
@@ -1082,3 +1082,15 @@ _Last updated: 2026-11-28_
 | Qassem al-Aboudi (Iraqi national security adviser) | 카심 알아부디 (이라크 국가안보보좌관) |
 | "tool of Trump" (Mokhber) | "트럼프의 도구" |
 | Bir Abu Shamlah (Sanaa) | 비르 아부 샴라 |
+| Ras Isa (Yemeni Red Sea fuel port, Hodeidah) | 라스 이사 |
+| Shedgum gas plant (Saudi Eastern Province) | 셰드굼 가스 플랜트 |
+| Uthmaniyah gas processing plant (Al Ahsa) | 우스마니야 가스처리 시설 |
+| Kirya (Israeli defence headquarters, Tel Aviv) | 키르야 |
+| Ron Dermer | 론 더머 |
+| Roy Folkman (Yashar faction leader) | 로이 폴크만 (야샤르 원내대표) |
+| Miki Zohar (Likud minister) | 미키 조하르 (리쿠드 장관) |
+| Shlomo Karhi (Likud minister) | 슐로모 카르히 (리쿠드 장관) |
+| Isaac Herzog (Israeli president) | 이츠하크 헤르초그 (이스라엘 대통령) |
+| Alexander Novak (Russian deputy PM) | 알렉산드르 노바크 (러시아 부총리) |
+| vote pairing (Knesset) | 표 상쇄(페어링) |
+| National Guard (Saudi Arabia) | 국가방위군 |
