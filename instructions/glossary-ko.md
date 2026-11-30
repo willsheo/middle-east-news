@@ -6,7 +6,7 @@ Pinned Korean renderings for recurring terms, so the Korean edition uses identic
 
 Register: analytical written style, 한다체 (plain reportive). Numbers in Arabic numerals with Korean units where natural (약 8,470만 배럴, 10억 달러). Outlet names stay in their original form ([Al Jazeera](...), [Bloomberg](...)); links unchanged. Confidence ratings: **신뢰도: 높음 / 중간 / 낮음**.
 
-_Last updated: 2026-11-30_
+_Last updated: 2026-12-01_
 
 ---
 
@@ -1094,3 +1094,12 @@ _Last updated: 2026-11-30_
 | Alexander Novak (Russian deputy PM) | 알렉산드르 노바크 (러시아 부총리) |
 | vote pairing (Knesset) | 표 상쇄(페어링) |
 | National Guard (Saudi Arabia) | 국가방위군 |
+| two day plan (Araghchi, reopen Hormuz within 48 hours of the blockade being lifted) | 2일 계획 |
+| Degel HaTorah (UTJ faction) | 데겔 하토라 |
+| Agudat Yisrael (UTJ faction) | 아구다트 이스라엘 |
+| Haredi / Haredim | 하레디 |
+| Mahdi al-Mashat (head of the Houthi Supreme Political Council) | 마흐디 알마샤트 (후티 최고정치위원회 의장) |
+| Supreme Political Council (Houthi) | 최고정치위원회 |
+| unmanned surface vessel (USV) | 무인 수상정 |
+| Dhahran al-Janoub (Saudi Arabia, Asir border district) | 다흐란 알자누브 |
+| capital call (market stabilisation fund) | 자금 집행 |
