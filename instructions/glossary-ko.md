@@ -1103,3 +1103,10 @@ _Last updated: 2026-12-01_
 | unmanned surface vessel (USV) | 무인 수상정 |
 | Dhahran al-Janoub (Saudi Arabia, Asir border district) | 다흐란 알자누브 |
 | capital call (market stabilisation fund) | 자금 집행 |
+| Together (B'Yachad; Naftali Bennett's party) | '함께' (베네트의 당) |
+| Dov Lando (Degel HaTorah rabbi) | 도브 란도 (데겔 하토라 랍비) |
+| Moshe Hillel Hirsch (Degel HaTorah rabbi) | 모셰 힐렐 히르시 (데겔 하토라 랍비) |
+| Al-Thuwaylah (village, southern Saudi Arabia) | 알투와일라 |
+| confidence vote (Knesset) | 신임 투표 |
+| draft framework (Yashar's military service proposal to UTJ) | 기본안 초안 |
+| Ilham Aliyev (president of Azerbaijan) | 일함 알리예프 (아제르바이잔 대통령) |
