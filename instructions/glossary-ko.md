@@ -1110,3 +1110,12 @@ _Last updated: 2026-12-01_
 | confidence vote (Knesset) | 신임 투표 |
 | draft framework (Yashar's military service proposal to UTJ) | 기본안 초안 |
 | Ilham Aliyev (president of Azerbaijan) | 일함 알리예프 (아제르바이잔 대통령) |
+| MT Glasgow (Liberian flagged LNG carrier struck Dec 2, 2026) | MT 글래스고호 |
+| MT Leader (Liberian flagged crude tanker targeted by a drone Dec 1, 2026) | MT 리더호 |
+| Sarbananda Sonowal (India's shipping minister) | 사르바난다 소노왈 (인도 해운장관) |
+| delayed report (UKMTO) | 지연 보고 |
+| oil products cargo (blockade leakage) | 석유제품 화물 |
+| slate (Knesset electoral list, e.g. Bennett's 12 seat slate) | 의원 명단 |
+| Al-Turbah (town near Taiz, Yemen) | 알투르바 |
+| Bassam al-Hassan (former Syrian general) | 바삼 알하산 (전 시리아 장군) |
+| Sudan Quad (US, Saudi Arabia, Egypt, UAE) | 수단 4자 협의체 |
