@@ -1119,3 +1119,20 @@ _Last updated: 2026-12-01_
 | Al-Turbah (town near Taiz, Yemen) | 알투르바 |
 | Bassam al-Hassan (former Syrian general) | 바삼 알하산 (전 시리아 장군) |
 | Sudan Quad (US, Saudi Arabia, Egypt, UAE) | 수단 4자 협의체 |
+| Mohammed al-Saud (Syrian navy commander, killed in Saudi Arabia Dec 3, 2026) | 모하메드 알사우드 (시리아 해군사령관) |
+| Murhaf Abu Qasra (Syrian defence minister) | 무르하프 아부 카스라 (시리아 국방장관) |
+| joint investigation committee (Saudi and Syrian) | 합동 조사위원회 |
+| accidental error (Syrian defence ministry wording) | 우발적 실수 |
+| Olaya district (Riyadh) | 올라야 지구 |
+| Hajjah province (Yemen) | 하자주 |
+| Shuqaiq power plant (Jazan province) | 슈카이크 발전소 |
+| Pumping Station 10 (East-West pipeline) | 10번 펌프장 |
+| Yousef Jabareen (Joint List chair) | 유세프 자바린 (조인트 리스트 대표) |
+| Eitan Ginzburg (breakaway lawmaker from Bennett's party) | 에이탄 긴즈부르그 |
+| Finance Committee / House Committee (Knesset) | 재무위원회 / 운영위원회 |
+| Basic Law (Israel) | 기본법 |
+| Raz Nizri (Yashar lead negotiator) | 라즈 니즈리 (야샤르 수석 협상가) |
+| Yechiel Nadel (rabbi, Degel HaTorah negotiator) | 예히엘 나델 |
+| turned back / redirected (vessels, CENTCOM blockade count) | 회항 |
+| United Bank Limited (UBL, Pakistan) | 유나이티드 은행(UBL) |
+| Economic Cooperation Organization (ECO) | 경제협력기구(ECO) |
