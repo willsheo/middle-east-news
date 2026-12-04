@@ -1136,3 +1136,16 @@ _Last updated: 2026-12-01_
 | turned back / redirected (vessels, CENTCOM blockade count) | 회항 |
 | United Bank Limited (UBL, Pakistan) | 유나이티드 은행(UBL) |
 | Economic Cooperation Organization (ECO) | 경제협력기구(ECO) |
+| Fujairah (UAE port, Gulf of Oman) | 푸자이라 |
+| state commission of inquiry (Israel, October 7) | 국가조사위원회 |
+| judicial overhaul (Israel) | 사법 개편 |
+| Yaakov Asher (UTJ head) | 야코브 아셰르 (UTJ 대표) |
+| Yoram Cohen (Yashar No. 2) | 요람 코헨 (야샤르 2인자) |
+| Sheikh Tamim bin Hamad Al Thani (Emir of Qatar) | 셰이크 타밈 빈 하마드 알사니 (카타르 국왕) |
+| Doha Forum | 도하 포럼 |
+| "no war, no peace" (Iran) | "전쟁도 평화도 아닌" 상태 |
+| sell side sidecar | 매도 사이드카 |
+| OpenAI | 오픈AI |
+| buffer zone (southern Syria) | 완충지대 |
+| Mohammed al-Bukhaiti (Houthi political bureau) | 모하메드 알부하이티 (후티 정치국 위원) |
+| Muqtada al-Sadr | 무크타다 알사드르 |
