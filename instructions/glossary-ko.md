@@ -6,7 +6,7 @@ Pinned Korean renderings for recurring terms, so the Korean edition uses identic
 
 Register: analytical written style, 한다체 (plain reportive). Numbers in Arabic numerals with Korean units where natural (약 8,470만 배럴, 10억 달러). Outlet names stay in their original form ([Al Jazeera](...), [Bloomberg](...)); links unchanged. Confidence ratings: **신뢰도: 높음 / 중간 / 낮음**.
 
-_Last updated: 2026-12-01_
+_Last updated: 2026-12-06_
 
 ---
 
@@ -1149,3 +1149,18 @@ _Last updated: 2026-12-01_
 | buffer zone (southern Syria) | 완충지대 |
 | Mohammed al-Bukhaiti (Houthi political bureau) | 모하메드 알부하이티 (후티 정치국 위원) |
 | Muqtada al-Sadr | 무크타다 알사드르 |
+| F-16 (US fighter jet) | F-16 (전투기) |
+| friendly fire | 아군 오인 사격 |
+| surface to air missile | 지대공 미사일 |
+| Farasan Islands (Saudi Arabia, Red Sea off Jazan) | 파라산 제도 |
+| Al Faisaliah Tower (Riyadh) | 알파이살리아 타워 |
+| al-Sabaha fuel depot (Yemen Petroleum Company, Sanaa) | 알사바하 연료 저장소 (예멘석유회사, 사나) |
+| "decisive military response" (Saudi led coalition) | "단호한 군사 대응" |
+| official selling price (OSP, Saudi Aramco) | 공식판매가격 |
+| Arab Light (Saudi crude grade) | 아랍 라이트 |
+| Oman and Dubai average (Asian crude benchmark) | 오만·두바이 평균 |
+| anchorage (Fujairah, Gulf of Oman) | 정박지 |
+| Elyasaf Peretz (Yashar MK) | 엘리아사프 페레츠 (야샤르 의원) |
+| Balad (Joint List faction) | 발라드 (조인트 리스트 계파) |
+| "Unity now" (Israeli protest chant) | "지금 통합을" |
+| joint military command (Iran) | 합동군사령부 |
