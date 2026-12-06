@@ -6,7 +6,7 @@ Pinned Korean renderings for recurring terms, so the Korean edition uses identic
 
 Register: analytical written style, 한다체 (plain reportive). Numbers in Arabic numerals with Korean units where natural (약 8,470만 배럴, 10억 달러). Outlet names stay in their original form ([Al Jazeera](...), [Bloomberg](...)); links unchanged. Confidence ratings: **신뢰도: 높음 / 중간 / 낮음**.
 
-_Last updated: 2026-12-06_
+_Last updated: 2026-12-07_
 
 ---
 
@@ -1164,3 +1164,8 @@ _Last updated: 2026-12-06_
 | Balad (Joint List faction) | 발라드 (조인트 리스트 계파) |
 | "Unity now" (Israeli protest chant) | "지금 통합을" |
 | joint military command (Iran) | 합동군사령부 |
+| FOGAS (Angola flagged LPG carrier disabled by the US, Dec 6, 2026) | FOGAS호 (앙골라 선적 LPG 운반선, 선명은 원문 표기) |
+| strategic patience (Ratcliffe on Trump's Iran policy) | 전략적 인내 |
+| 38th government (Israel) | 제38대 정부 |
+| emergency brake (Eisenkot) | 비상 브레이크 |
+| Nafez Sabih (Hamas military wing chief) | 나페즈 사비흐 (하마스 군사조직 수장) |
