@@ -1169,3 +1169,9 @@ _Last updated: 2026-12-07_
 | 38th government (Israel) | 제38대 정부 |
 | emergency brake (Eisenkot) | 비상 브레이크 |
 | Nafez Sabih (Hamas military wing chief) | 나페즈 사비흐 (하마스 군사조직 수장) |
+| incorrect targeting (Pentagon term replacing friendly fire) | 잘못된 표적 지정 |
+| Marisks (maritime intelligence service) | 마리스크스 |
+| Desh Viraat (Indian VLCC) | 데시 비라트 |
+| Ghanem Island (Strait of Hormuz) | 가넴 섬 |
+| Judicial Council (Lebanon) | 사법위원회 |
+| Mohammad Eslami (AEOI head) | 모함마드 에슬라미 |
