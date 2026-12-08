@@ -1175,3 +1175,12 @@ _Last updated: 2026-12-07_
 | Ghanem Island (Strait of Hormuz) | 가넴 섬 |
 | Judicial Council (Lebanon) | 사법위원회 |
 | Mohammad Eslami (AEOI head) | 모함마드 에슬라미 |
+| Umm Salal (Qatari LNG carrier struck Dec 7, 2026) | 움살랄호 |
+| Nakilat (Qatar Gas Transport Company) | 나킬라트 |
+| QatarEnergy | 카타르에너지 |
+| KOGAS (Korea Gas Corporation) | 한국가스공사 |
+| Chili Tropper (Yashar MK) | 칠리 트로퍼 (야샤르 의원) |
+| Shira Shapiro (Yashar MK) | 시라 샤피로 (야샤르 의원) |
+| Nir Hagbi (Yashar list, Tropper's successor) | 니르 하그비 |
+| Kibbutz Kissufim | 키수핌 키부츠 |
+| EIA Short-Term Energy Outlook (STEO) | EIA 단기에너지전망 |
