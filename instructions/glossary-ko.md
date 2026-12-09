@@ -1184,3 +1184,9 @@ _Last updated: 2026-12-07_
 | Nir Hagbi (Yashar list, Tropper's successor) | 니르 하그비 |
 | Kibbutz Kissufim | 키수핌 키부츠 |
 | EIA Short-Term Energy Outlook (STEO) | EIA 단기에너지전망 |
+| Kingdom Tower (Riyadh) | 킹덤타워 |
+| Grand Serail (Beirut, PM's office) | 그랜드 세라이(총리 청사) |
+| Ebrahim Azizi (Iranian parliament national security committee chair) | 에브라힘 아지지 (이란 의회 국가안보위원장) |
+| extraordinary session (National Assembly) | 임시국회 |
+| religious status quo (Israel) | 종교 현상 유지 |
+| CENTCOM Maritime Industry Conference (London) | 중부사령부 해운업계 회의(런던) |
