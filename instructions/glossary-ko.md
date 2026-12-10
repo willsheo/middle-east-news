@@ -1190,3 +1190,10 @@ _Last updated: 2026-12-07_
 | extraordinary session (National Assembly) | 임시국회 |
 | religious status quo (Israel) | 종교 현상 유지 |
 | CENTCOM Maritime Industry Conference (London) | 중부사령부 해운업계 회의(런던) |
+| Yair Lapid (Israeli foreign minister, Yesh Atid) | 야이르 라피드 (이스라엘 외무장관, 예시 아티드) |
+| Liran Avisar Ben-Horin (Israeli finance minister, Yashar) | 리란 아비사르 벤호린 (이스라엘 재무장관, 야샤르) |
+| Sharon Sharabi (Yisrael Beytenu MK) | 샤론 샤라비 (이스라엘 베이테누 의원) |
+| Meir Porush (UTJ MK) | 메이르 포루시 (UTJ 의원) |
+| Eliakim Stark (UTJ MK) | 엘리아킴 스타크 (UTJ 의원) |
+| day of popular protest (Hezbollah) | 민중 항의의 날 |
+| Al-Hafa power station (Sanaa) | 알하파 발전소 (사나) |
