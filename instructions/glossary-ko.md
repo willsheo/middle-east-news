@@ -1197,3 +1197,14 @@ _Last updated: 2026-12-07_
 | Eliakim Stark (UTJ MK) | 엘리아킴 스타크 (UTJ 의원) |
 | day of popular protest (Hezbollah) | 민중 항의의 날 |
 | Al-Hafa power station (Sanaa) | 알하파 발전소 (사나) |
+| security cabinet (Israel) | 안보 내각 |
+| Yair Golan (Israeli national security minister, The Democrats) | 야이르 골란 (이스라엘 국가안보장관, 민주당) |
+| Oded Forer (Israeli justice minister) | 오데드 포레르 (이스라엘 법무장관) |
+| Keren Terner (Israeli transportation minister) | 케렌 테르네르 (이스라엘 교통장관) |
+| Hamra Street (Beirut) | 함라 거리 (베이루트) |
+| Sanaa University | 사나 대학교 |
+| Iran withdrawal resolution (US House, war powers) | 이란 철군 결의안 |
+| unauthorised hostilities | 의회 승인 없는 적대행위 |
+| Nancy Mace / Warren Davidson / Brian Fitzpatrick (US Representatives) | 낸시 메이스 / 워런 데이비드슨 / 브라이언 피츠패트릭 (미 하원의원) |
+| government survey report (attached to the Cheonghae motion) | 정부 조사활동보고서 |
+| permissive environment (Cheonghae report) | 허용적 환경 |
