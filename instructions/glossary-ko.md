@@ -1208,3 +1208,15 @@ _Last updated: 2026-12-07_
 | Nancy Mace / Warren Davidson / Brian Fitzpatrick (US Representatives) | 낸시 메이스 / 워런 데이비드슨 / 브라이언 피츠패트릭 (미 하원의원) |
 | government survey report (attached to the Cheonghae motion) | 정부 조사활동보고서 |
 | permissive environment (Cheonghae report) | 허용적 환경 |
+| stopgap funding bill (US Congress) | 임시 예산안 |
+| John Barrasso (US Senate Republican whip) | 존 버라소 (미 상원 공화당 원내총무) |
+| Tammy Duckworth / Tim Kaine / Jeff Merkley (US Senators) | 태미 덕워스 / 팀 케인 / 제프 머클리 (미 상원의원) |
+| Tawahi (district of Aden) | 타와히 (아덴의 구역) |
+| coast guard headquarters (Aden) | 해안경비대 본부 |
+| Security and Intelligence Service (Houthi) | 보안정보국 (후티) |
+| Mohammad Raad (head of Hezbollah's parliamentary bloc) | 모하마드 라아드 (헤즈볼라 의회 블록 대표) |
+| Ring Bridge / Salim Salam road (Beirut) | 링 브리지 / 살림 살람 도로 |
+| Marjayoun (south Lebanon district) | 마르자윤 |
+| Kim Min-seok (Democratic Party of Korea leader) | 김민석 (더불어민주당 대표) |
+| Jung Chung-rae (former Democratic Party of Korea leader) | 정청래 (전 더불어민주당 대표) |
+| handover meeting (outgoing and incoming prime minister) | 인수인계 |
