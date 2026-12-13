@@ -1220,3 +1220,13 @@ _Last updated: 2026-12-07_
 | Kim Min-seok (Democratic Party of Korea leader) | 김민석 (더불어민주당 대표) |
 | Jung Chung-rae (former Democratic Party of Korea leader) | 정청래 (전 더불어민주당 대표) |
 | handover meeting (outgoing and incoming prime minister) | 인수인계 |
+| Khalid bin Salman (Saudi defence minister) | 칼리드 빈 살만 (사우디 국방장관) |
+| Mar-a-Lago | 마러라고 |
+| Channel 14 (Israeli broadcaster) | 채널14 (이스라엘 방송) |
+| Sepah News (IRGC outlet) | 세파 뉴스 |
+| Al Masirah TV (Houthi) | 알마시라 TV |
+| Bajil cement factory (Hodeidah) | 바질 시멘트 공장 |
+| Isaac Amit (president of Israel's Supreme Court) | 이츠하크 아미트 (이스라엘 대법원장) |
+| Ayalon Highway (Tel Aviv) | 아얄론 고속도로 |
+| internationally recognised shipping lanes (CENTCOM term) | 국제적으로 공인된 항로 |
+| interim report (state commission of inquiry) | 중간 보고서 |
