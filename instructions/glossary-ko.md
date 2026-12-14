@@ -1230,3 +1230,9 @@ _Last updated: 2026-12-07_
 | Ayalon Highway (Tel Aviv) | 아얄론 고속도로 |
 | internationally recognised shipping lanes (CENTCOM term) | 국제적으로 공인된 항로 |
 | interim report (state commission of inquiry) | 중간 보고서 |
+| National Defense Authorization Act (NDAA, US) | 국방수권법(NDAA) |
+| Esther Hayut (former president of Israel's Supreme Court) | 에스테르 하유트 (전 이스라엘 대법원장) |
+| Doral (Trump golf resort, Florida) | 도럴 |
+| Sabr front (Taiz governorate) | 사브르 전선 |
+| Captain Leon (tanker) | 캡틴 레온 |
+| Kaja Kallas (EU foreign policy chief) | 카야 칼라스 (EU 외교안보 고위대표) |
