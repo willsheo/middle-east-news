@@ -1236,3 +1236,14 @@ _Last updated: 2026-12-07_
 | Sabr front (Taiz governorate) | 사브르 전선 |
 | Captain Leon (tanker) | 캡틴 레온 |
 | Kaja Kallas (EU foreign policy chief) | 카야 칼라스 (EU 외교안보 고위대표) |
+| Al Kharsaah (Qatari Q-Flex LNG carrier struck Dec 14, 2026) | 알카르사호 |
+| Lucia A (San Marino flagged tanker struck Dec 14, 2026) | 루시아 A호 |
+| Pure Point (Saint Kitts and Nevis flagged tanker hit near Basra, Dec 15, 2026) | 퓨어포인트호 |
+| Q-Flex (LNG carrier class) | 큐플렉스급 |
+| dhow (motor sailing vessel) | 다우선 |
+| Samsung Heavy Industries | 삼성중공업 |
+| Seapeak (LNG shipping company) | 씨피크 |
+| Tawuniya tower (Riyadh) | 타우니야 타워 |
+| Basra oil port | 바스라 석유항 |
+| Jason Crow / Ro Khanna (US Representatives) | 제이슨 크로 / 로 카나 (미 하원의원) |
+| Roger Wicker / John Thune (US Senators) | 로저 위커 / 존 튠 (미 상원의원) |
