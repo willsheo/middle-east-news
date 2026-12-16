@@ -1247,3 +1247,12 @@ _Last updated: 2026-12-07_
 | Basra oil port | 바스라 석유항 |
 | Jason Crow / Ro Khanna (US Representatives) | 제이슨 크로 / 로 카나 (미 하원의원) |
 | Roger Wicker / John Thune (US Senators) | 로저 위커 / 존 튠 (미 상원의원) |
+| Lilac (tanker sunk off Djibouti, Dec 16, 2026) | 릴락호 |
+| Bakri Group (Saudi shipping owner) | 바크리 그룹 |
+| SOMO (Iraq's State Oil Marketing Organization) | 국영석유판매공사(SOMO) |
+| Security Media Cell (Iraq) | 이라크 안보미디어셀 |
+| Ahmad Reza Pourdastan (Iranian army strategic studies centre) | 아마드 레자 푸르다스탄 |
+| suspension of the rules (US House, two thirds vote) | 규칙 적용 정지 절차 |
+| Adam Smith (House Armed Services ranking Democrat) | 애덤 스미스 (미 하원 군사위 민주당 간사) |
+| Mike Johnson (House Speaker) | 마이크 존슨 (미 하원의장) |
+| security threat level (for Korean ships, Ministry of Oceans and Fisheries) | 보안 위협 수준 |
