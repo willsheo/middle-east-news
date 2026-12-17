@@ -1256,3 +1256,12 @@ _Last updated: 2026-12-07_
 | Adam Smith (House Armed Services ranking Democrat) | 애덤 스미스 (미 하원 군사위 민주당 간사) |
 | Mike Johnson (House Speaker) | 마이크 존슨 (미 하원의장) |
 | security threat level (for Korean ships, Ministry of Oceans and Fisheries) | 보안 위협 수준 |
+| Kpler (commodity data firm) | 케플러 |
+| Mulberry (tanker struck east of Ras Al Khafji, Dec 16, 2026) | 멀베리호 |
+| Ocean Loyalty (Sinokor operated tanker struck at Fujairah, Dec 16, 2026) | 오션 로열티호 |
+| Plata Singapore (Sinokor operated tanker struck at Fujairah, Dec 16, 2026) | 플라타 싱가포르호 |
+| Mike Rogers (House Armed Services chair) | 마이크 로저스 (미 하원 군사위원장) |
+| European Central Bank (ECB) | 유럽중앙은행 |
+| Future Minerals Forum (Riyadh) | 미래광물포럼 |
+| Hadid-110 (Iranian designed drone) | 하디드-110 |
+| Ilyas Moussa Dawaleh (Djibouti finance minister) | 일리아스 무사 다왈레 (지부티 재무장관) |
