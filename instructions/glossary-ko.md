@@ -1265,3 +1265,8 @@ _Last updated: 2026-12-07_
 | Future Minerals Forum (Riyadh) | 미래광물포럼 |
 | Hadid-110 (Iranian designed drone) | 하디드-110 |
 | Ilyas Moussa Dawaleh (Djibouti finance minister) | 일리아스 무사 다왈레 (지부티 재무장관) |
+| Al-Madaya (electricity distribution station, Jazan) | 알마다야 (자잔 배전소) |
+| electricity distribution station | 배전소 |
+| mine laying operations (IRGC footage) | 기뢰 부설 작전 |
+| Navig8 Prestige JKB (Singapore flagged tanker) | 내비게이트8 프레스티지 JKB호 |
+| Abdullah bin Zayed (UAE foreign minister) | 압둘라 빈 자이드 (UAE 외무장관) |
