@@ -1270,3 +1270,8 @@ _Last updated: 2026-12-07_
 | mine laying operations (IRGC footage) | 기뢰 부설 작전 |
 | Navig8 Prestige JKB (Singapore flagged tanker) | 내비게이트8 프레스티지 JKB호 |
 | Abdullah bin Zayed (UAE foreign minister) | 압둘라 빈 자이드 (UAE 외무장관) |
+| Umm al-Ghanam (Omani island, Musandam) | 움알가남섬 |
+| UN Verification and Inspection Mechanism (UNVIM, Yemen) | 유엔 검증·검색 메커니즘(UNVIM) |
+| skinny NDAA (slimmed defence authorisation bill) | 축소판 국방수권법안 |
+| Jeanne Shaheen (US Senator) | 진 섀힌 (미 상원의원) |
+| Hostages Square (Tel Aviv) | 인질 광장 |
