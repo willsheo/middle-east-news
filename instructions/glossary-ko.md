@@ -6,7 +6,7 @@ Pinned Korean renderings for recurring terms, so the Korean edition uses identic
 
 Register: analytical written style, 한다체 (plain reportive). Numbers in Arabic numerals with Korean units where natural (약 8,470만 배럴, 10억 달러). Outlet names stay in their original form ([Al Jazeera](...), [Bloomberg](...)); links unchanged. Confidence ratings: **신뢰도: 높음 / 중간 / 낮음**.
 
-_Last updated: 2026-12-07_
+_Last updated: 2026-12-21_
 
 ---
 
@@ -1275,3 +1275,10 @@ _Last updated: 2026-12-07_
 | skinny NDAA (slimmed defence authorisation bill) | 축소판 국방수권법안 |
 | Jeanne Shaheen (US Senator) | 진 섀힌 (미 상원의원) |
 | Hostages Square (Tel Aviv) | 인질 광장 |
+| Khazeen gas company (LPG facility, Jeddah) | 카진 가스 회사 (지다 LPG 시설) |
+| Al Faw (Iraq, Basra province) | 알파우 (이라크 바스라주) |
+| side loading area (Basra, ship to ship) | 측면 선적 구역 |
+| cloture vote (US Senate) | 토론 종결 표결 |
+| Safadasht (west of Tehran) | 사파다슈트 (테헤란 서쪽) |
+| Cola district (Beirut) | 콜라 지역 (베이루트) |
+| SHT2 (Marshall Islands flagged tanker) | SHT2 (마셜제도 선적 유조선, 선명은 원문 표기) |
