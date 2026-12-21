@@ -1282,3 +1282,9 @@ _Last updated: 2026-12-21_
 | Safadasht (west of Tehran) | 사파다슈트 (테헤란 서쪽) |
 | Cola district (Beirut) | 콜라 지역 (베이루트) |
 | SHT2 (Marshall Islands flagged tanker) | SHT2 (마셜제도 선적 유조선, 선명은 원문 표기) |
+| Nasiriyah (Dhi Qar province, Iraq) | 나시리야 (이라크 디카르주) |
+| Batha district (Dhi Qar) | 바타 지역 (디카르주) |
+| Jazan City Port for Primary and Downstream Industries | 자잔 기초·다운스트림 산업도시 항만 |
+| marine pier | 해상 부두 |
+| crude pumping halt (Basra) | 원유 송출 중단 |
+| nationwide shutdown (Iran, energy saving) | 전국 휴무 |
