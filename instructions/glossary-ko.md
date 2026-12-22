@@ -6,7 +6,7 @@ Pinned Korean renderings for recurring terms, so the Korean edition uses identic
 
 Register: analytical written style, 한다체 (plain reportive). Numbers in Arabic numerals with Korean units where natural (약 8,470만 배럴, 10억 달러). Outlet names stay in their original form ([Al Jazeera](...), [Bloomberg](...)); links unchanged. Confidence ratings: **신뢰도: 높음 / 중간 / 낮음**.
 
-_Last updated: 2026-12-21_
+_Last updated: 2026-12-23_
 
 ---
 
@@ -1288,3 +1288,9 @@ _Last updated: 2026-12-21_
 | marine pier | 해상 부두 |
 | crude pumping halt (Basra) | 원유 송출 중단 |
 | nationwide shutdown (Iran, energy saving) | 전국 휴무 |
+| GasLog Greece / Charlotte Maersk / Trident 9 (ship names) | 선명은 원문 표기 |
+| Marisks / Vanguard (maritime security firms) | 원문 표기 (해상 보안업체) |
+| Ahfad Bilal camp (Bani al-Harith, near Sanaa) | 아흐파드 빌랄 난민촌 (사나 인근) |
+| delayed report (UKMTO) | 지연 보고 |
+| highly enriched uranium | 고농축 우라늄 |
+| "none falsifies" (indicator condition) | 그런 사건이 없으면 반증된다 ("없어도 반증되지 않는다"로 옮기지 않는다) |
