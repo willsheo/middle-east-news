@@ -6,7 +6,7 @@ Pinned Korean renderings for recurring terms, so the Korean edition uses identic
 
 Register: analytical written style, 한다체 (plain reportive). Numbers in Arabic numerals with Korean units where natural (약 8,470만 배럴, 10억 달러). Outlet names stay in their original form ([Al Jazeera](...), [Bloomberg](...)); links unchanged. Confidence ratings: **신뢰도: 높음 / 중간 / 낮음**.
 
-_Last updated: 2026-12-23_
+_Last updated: 2026-12-24_
 
 ---
 
@@ -1294,3 +1294,7 @@ _Last updated: 2026-12-23_
 | delayed report (UKMTO) | 지연 보고 |
 | highly enriched uranium | 고농축 우라늄 |
 | "none falsifies" (indicator condition) | 그런 사건이 없으면 반증된다 ("없어도 반증되지 않는다"로 옮기지 않는다) |
+| Al Shamal / Floria / Wildebeest / Stella (ship names) | 선명은 원문 표기 |
+| Basra Provincial Council | 바스라 주의회 |
+| Janta (Bekaa Valley, Lebanon) | 잔타 (레바논 베카) |
+| Future Response Fund (Korea) | 미래대응기금 |
