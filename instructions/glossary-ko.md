@@ -1298,3 +1298,13 @@ _Last updated: 2026-12-24_
 | Basra Provincial Council | 바스라 주의회 |
 | Janta (Bekaa Valley, Lebanon) | 잔타 (레바논 베카) |
 | Future Response Fund (Korea) | 미래대응기금 |
+| Shinas (Oman) | 시나스 (오만) |
+| Al Tarf (ship name) | 선명은 원문 표기 |
+| "remedial action" (Persian Gulf Strait Authority deadline) | "시정 조치" |
+| shuttle tanker | 셔틀 유조선 |
+| flaring (gas plant) | 플레어링 |
+| al-Arous peak, Jabal Sabr (Taiz) | 자발 사브르의 알아루스 고지 |
+| Martyrs' Square (Beirut) | 순교자 광장 |
+| Basrah Medium (crude grade) | 바스라 미디엄 |
+| Shenghong (Chinese refiner) | 성훙(Shenghong) |
+| shortened session (holiday trading) | 단축 거래 |
