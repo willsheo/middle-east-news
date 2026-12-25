@@ -1308,3 +1308,9 @@ _Last updated: 2026-12-24_
 | Basrah Medium (crude grade) | 바스라 미디엄 |
 | Shenghong (Chinese refiner) | 성훙(Shenghong) |
 | shortened session (holiday trading) | 단축 거래 |
+| front month (futures) | 근월물 |
+| contract roll (front month change) | 근월물 교체 |
+| Babil province (Iraq) | 바빌주 |
+| Joint Operations Command (Iraq) | 이라크 합동작전사령부 |
+| Juaymah (Saudi Gulf export terminal) | 주아이마 |
+| Gadi Eisenkot (Israeli prime minister) | 가디 아이젠코트 (이스라엘 총리) |
