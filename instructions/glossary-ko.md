@@ -1314,3 +1314,14 @@ _Last updated: 2026-12-24_
 | Joint Operations Command (Iraq) | 이라크 합동작전사령부 |
 | Juaymah (Saudi Gulf export terminal) | 주아이마 |
 | Gadi Eisenkot (Israeli prime minister) | 가디 아이젠코트 (이스라엘 총리) |
+| Bilal Abu Issa (Hezbollah military chief of staff) | 빌랄 아부 이사 (헤즈볼라 군 참모총장) |
+| Haytham Ali Tabatabai (former Hezbollah military chief, killed Nov 2025) | 하이삼 알리 타바타바이 (전 헤즈볼라 군 참모총장) |
+| Dohat al-Hoss (Mount Lebanon, south of Beirut) | 도하트 알호스 (마운트 레바논주, 베이루트 남쪽) |
+| Khaldeh (south of Beirut airport) | 칼데 |
+| Ali Ammar (Hezbollah lawmaker) | 알리 아마르 (헤즈볼라 의원) |
+| National News Agency (Lebanon, NNA) | 레바논 국영통신(NNA) |
+| Abu Mujahid al-Assaf (Kataib Hezbollah security chief) | 아부 무자히드 알아사프 (카타이브 헤즈볼라 보안 책임자) |
+| Al-Janoob Islamic Bank (Iraq, linked to al-Zaidi) | 알자누브 이슬람은행 |
+| Counter-Terrorism Service (Iraq) | 이라크 대테러부대 |
+| "iron fist" (Iraqi Counter-Terrorism Service) | "철권" |
+| "campaign of arrests" (Iraq, against Kataib Hezbollah) | "체포 작전" |
