@@ -6,7 +6,7 @@ Pinned Korean renderings for recurring terms, so the Korean edition uses identic
 
 Register: analytical written style, 한다체 (plain reportive). Numbers in Arabic numerals with Korean units where natural (약 8,470만 배럴, 10억 달러). Outlet names stay in their original form ([Al Jazeera](...), [Bloomberg](...)); links unchanged. Confidence ratings: **신뢰도: 높음 / 중간 / 낮음**.
 
-_Last updated: 2026-12-24_
+_Last updated: 2026-12-28_
 
 ---
 
@@ -1325,3 +1325,12 @@ _Last updated: 2026-12-24_
 | Counter-Terrorism Service (Iraq) | 이라크 대테러부대 |
 | "iron fist" (Iraqi Counter-Terrorism Service) | "철권" |
 | "campaign of arrests" (Iraq, against Kataib Hezbollah) | "체포 작전" |
+| Mohammad Ali Sharaf, "Hajj Abu Issa" (Hezbollah military commander, killed 2026-12-26; the Israeli military names him Bilal Abu Issa) | 모함마드 알리 샤라프 (하지 아부 이사) |
+| Ali Damoush (head of Hezbollah's executive council) | 알리 다무시 (헤즈볼라 집행위원회 의장) |
+| Nabi Chit (Bekaa, Lebanon) | 나비 시트 (레바논 베카) |
+| displacement warning (Israeli military, Lebanon) | 대피 경고 |
+| Abu Hussein al-Hamidawi (Kataib Hezbollah secretary general) | 아부 후세인 알하미다위 (카타이브 헤즈볼라 사무총장) |
+| Huqooq (Kataib Hezbollah political wing) / Saeed al-Sarrai | 후쿠크 (카타이브 헤즈볼라 정치 조직) / 사이드 알사라이 |
+| "hold off from commencing action" (Kataib Hezbollah order) | "행동 개시를 보류" |
+| Abdolreza Mesgarian (Iran's ambassador to Iraq) | 압돌레자 메스가리안 |
+| electricity transmission station (Jeddah) | 송전 변전소 |
