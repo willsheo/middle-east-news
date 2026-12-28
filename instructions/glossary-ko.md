@@ -6,7 +6,7 @@ Pinned Korean renderings for recurring terms, so the Korean edition uses identic
 
 Register: analytical written style, 한다체 (plain reportive). Numbers in Arabic numerals with Korean units where natural (약 8,470만 배럴, 10억 달러). Outlet names stay in their original form ([Al Jazeera](...), [Bloomberg](...)); links unchanged. Confidence ratings: **신뢰도: 높음 / 중간 / 낮음**.
 
-_Last updated: 2026-12-28_
+_Last updated: 2026-12-29_
 
 ---
 
@@ -1334,3 +1334,12 @@ _Last updated: 2026-12-28_
 | "hold off from commencing action" (Kataib Hezbollah order) | "행동 개시를 보류" |
 | Abdolreza Mesgarian (Iran's ambassador to Iraq) | 압돌레자 메스가리안 |
 | electricity transmission station (Jeddah) | 송전 변전소 |
+| Kumzar (Oman, Musandam) | 쿰자르 (오만 무산담) |
+| Mafraq market (Taiz governorate) | 마프라크 시장 (타이즈주) |
+| Ibrahim al-Mousawi (Hezbollah lawmaker) | 이브라힘 알무사위 (헤즈볼라 의원) |
+| Claude Ghanem (Lebanese military judge) | 클로드 가넴 (레바논 군 판사) |
+| Madi neighbourhood (Beirut's southern suburbs) | 마디 지역 (베이루트 남부 교외) |
+| Shura Council (Kataib Hezbollah) | 슈라위원회 (카타이브 헤즈볼라) |
+| "a shell of itself" / "final period" (Trump on Iran, 2026-12-28) | "껍데기만 남은 나라" / "마지막 시기" |
+| seven conditions (Iran, for talks and reopening Hormuz) | 7개 조건 |
+| temporary truce (Baghdad and Kataib Hezbollah) | 일시적 휴전 |
