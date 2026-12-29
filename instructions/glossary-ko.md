@@ -6,7 +6,7 @@ Pinned Korean renderings for recurring terms, so the Korean edition uses identic
 
 Register: analytical written style, 한다체 (plain reportive). Numbers in Arabic numerals with Korean units where natural (약 8,470만 배럴, 10억 달러). Outlet names stay in their original form ([Al Jazeera](...), [Bloomberg](...)); links unchanged. Confidence ratings: **신뢰도: 높음 / 중간 / 낮음**.
 
-_Last updated: 2026-12-29_
+_Last updated: 2026-12-30_
 
 ---
 
@@ -1343,3 +1343,12 @@ _Last updated: 2026-12-29_
 | "a shell of itself" / "final period" (Trump on Iran, 2026-12-28) | "껍데기만 남은 나라" / "마지막 시기" |
 | seven conditions (Iran, for talks and reopening Hormuz) | 7개 조건 |
 | temporary truce (Baghdad and Kataib Hezbollah) | 일시적 휴전 |
+| Harakat al-Nujaba (Iraq, Iran aligned group) | 하라카트 알누자바 (이라크 친이란 무장 단체) |
+| Popular Mobilization Commission (Iraq) | 인민동원위원회 (이라크) |
+| Baghdad Belt Operations Command / 12th Brigade (PMF) | 바그다드 벨트 작전사령부 / 제12여단 (인민동원군) |
+| "understandings" (Baghdad and the factions) | "양해" |
+| "by no means responsible or justifiable" (Baghaei on the Cheonghae Unit, 2026-12-29) | "결코 책임 있거나 정당화할 수 있는" 것이 아니다 |
+| Duqm (Oman port) | 두큼 (오만 항구) |
+| Bu Samra / Ocean Freedom (ship names) | 선명은 원문 표기 |
+| sea drone (suspected Iranian minelayer) | 해상 드론 (기뢰 부설 의심) |
+| Mocha (Yemen, Red Sea port; same place as Mokha) | 모카 |
