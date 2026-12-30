@@ -1352,3 +1352,13 @@ _Last updated: 2026-12-30_
 | Bu Samra / Ocean Freedom (ship names) | 선명은 원문 표기 |
 | sea drone (suspected Iranian minelayer) | 해상 드론 (기뢰 부설 의심) |
 | Mocha (Yemen, Red Sea port; same place as Mokha) | 모카 |
+| Sovereignty Document (Iraq, September 30, 2026 accord on faction weapons) | 주권 문서 |
+| Humanitarian Operations Coordination Centre (Houthi run) | 인도주의 작전 조정센터 (후티 운영) |
+| Lim Woong-soon (South Korea foreign minister) | 임웅순 (외교부 장관) |
+| Sabah al-Numan (spokesman for Iraq's commander in chief) | 사바 알누만 (이라크 군 총사령관 대변인) |
+| Nitzan Alon (Israeli national security adviser) | 니찬 알론 (이스라엘 국가안보보좌관) |
+| Nabil Fahmy (Arab League secretary general) | 나빌 파흐미 (아랍연맹 사무총장) |
+| Tripoli (north Lebanon) / Beddawi highway | 트리폴리 (레바논 북부) / 베다위 고속도로 |
+| Al-Mawsim (Jazan, Saudi Arabia) | 알마우심 (사우디아라비아 자잔) |
+| Dongmyeong Unit (Korean contingent in UNIFIL) | 동명부대 |
+| "shortsighted" decision (Baghaei on the Cheonghae Unit) | "근시안적" 결정 |
