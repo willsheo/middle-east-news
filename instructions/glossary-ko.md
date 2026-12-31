@@ -1362,3 +1362,12 @@ _Last updated: 2026-12-30_
 | Al-Mawsim (Jazan, Saudi Arabia) | 알마우심 (사우디아라비아 자잔) |
 | Dongmyeong Unit (Korean contingent in UNIFIL) | 동명부대 |
 | "shortsighted" decision (Baghaei on the Cheonghae Unit) | "근시안적" 결정 |
+| drifting naval mine (Red Sea, coalition claim) | 부유 기뢰 |
+| "act of maritime terrorism" (coalition on Red Sea mines) | "해상 테러 행위" |
+| Al Majdoul Tower (Riyadh) | 알마즈둘 타워 (리야드) |
+| vehicle carrier / car carrier | 자동차 운반선 |
+| YT Victory (Panama flagged vehicle carrier, struck off Fujairah) | YT 빅토리호 |
+| Midi (Yemeni Red Sea port) | 미디 (예멘 홍해 연안 항구) |
+| UN Security Council Resolution 2844 (UNIFIL drawdown tasks) | 유엔 안전보장이사회 결의 2844호 |
+| "prohibited zone" (Iranian army, east of Hormuz) | "금지 구역" |
+| Avigdor Lieberman (Israeli defence minister) | 아비그도르 리베르만 (이스라엘 국방장관) |
