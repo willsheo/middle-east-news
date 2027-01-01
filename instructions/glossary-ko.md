@@ -6,7 +6,7 @@ Pinned Korean renderings for recurring terms, so the Korean edition uses identic
 
 Register: analytical written style, 한다체 (plain reportive). Numbers in Arabic numerals with Korean units where natural (약 8,470만 배럴, 10억 달러). Outlet names stay in their original form ([Al Jazeera](...), [Bloomberg](...)); links unchanged. Confidence ratings: **신뢰도: 높음 / 중간 / 낮음**.
 
-_Last updated: 2026-12-30_
+_Last updated: 2027-01-02_
 
 ---
 
@@ -1371,3 +1371,13 @@ _Last updated: 2026-12-30_
 | UN Security Council Resolution 2844 (UNIFIL drawdown tasks) | 유엔 안전보장이사회 결의 2844호 |
 | "prohibited zone" (Iranian army, east of Hormuz) | "금지 구역" |
 | Avigdor Lieberman (Israeli defence minister) | 아비그도르 리베르만 (이스라엘 국방장관) |
+| Al Faya (Liberia flagged VLCC, struck 2026-12-31) | 알파야호 |
+| "Nothing imminent, but Iran is misbehaving" (Trump, 2026-12-31) | "임박한 것은 없지만 이란은 못되게 굴고 있다" |
+| maximal alert (Israel, Channel 12) | 최고 경계 태세 |
+| "no independent discretion" (Israeli official on Iran) | "독자적 재량이 없다" |
+| "smart and limited operation" (Channel 12) | "정교하고 제한된 작전" |
+| explosive laden boat (Houthi, Red Sea) | 폭발물 적재 보트 |
+| orderly drawdown and withdrawal (UNIFIL) | 질서 있는 감축과 철수 |
+| Tyre (south Lebanon city and district) | 티레 |
+| Khiam / Hula / Mayfdoun / Qabrikha (south Lebanon towns) | 키암 / 훌라 / 마이프둔 / 카브리카 |
+| Saveh (Iranian city) | 사베 |
